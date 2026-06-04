@@ -1,0 +1,20 @@
+{
+    "indexes": [
+        {
+            "name": "S&P500",
+            "ticker": "^GSPC"
+        },
+        {
+            "name": "Dow Jones",
+            "ticker": "^DJI"
+        },
+        {
+            "name": "Nasdaq",
+            "ticker": "^IXIC"
+        },
+        {
+            "name": "Philadelphia Semiconductor",
+            "ticker": "^SOX"
+        }
+    ]
+}

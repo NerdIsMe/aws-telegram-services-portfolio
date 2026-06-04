@@ -1,0 +1,1 @@
+# Uses the Lambda runtime boto3 package; no additional dependencies are needed.

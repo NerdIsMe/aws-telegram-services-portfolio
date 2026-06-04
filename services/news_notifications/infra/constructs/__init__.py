@@ -1,0 +1,1 @@
+"""News service construct helpers."""

@@ -1,0 +1,1 @@
+"""Repo-level CDK stacks shared across the application."""

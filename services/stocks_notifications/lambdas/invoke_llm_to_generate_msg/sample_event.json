@@ -1,0 +1,87 @@
+{
+    "exchange_rates": {
+        "searchDate": "2026-03-17",
+        "exchangeRates": [
+            {
+                "name": "USD/NTD",
+                "date": "2026-03-16",
+                "value": 31.944,
+                "changes": 0.0482,
+                "changePercent": 0.1511
+            },
+            {
+                "name": "USD/JPY",
+                "date": "2026-03-16",
+                "value": 159.039,
+                "changes": -0.167,
+                "changePercent": -0.1049
+            },
+            {
+                "name": "RMB/NTD",
+                "date": "2026-03-16",
+                "value": 4.6447,
+                "changes": null,
+                "changePercent": null
+            },
+            {
+                "name": "EUR/NTD",
+                "date": "2026-03-16",
+                "value": 36.8179,
+                "changes": 0.0863,
+                "changePercent": 0.2349
+            },
+            {
+                "name": "JPY/NTD",
+                "date": "2026-03-16",
+                "value": 0.2011,
+                "changes": 0.0009,
+                "changePercent": 0.4541
+            }
+        ]
+    },
+    "market_indices": {
+        "date": "2026-03-20",
+        "indices": [
+            {
+                "name": "加權指數",
+                "closingIndex": "33,342.51",
+                "changeSign": "-",
+                "changePoints": "57.81",
+                "changePercent": "0.17"
+            }
+        ]
+    },
+    "stock_prices": {
+        "Date": "2026-03-20",
+        "stocks": [
+            {
+                "Code": "2330",
+                "Name": "台積電",
+                "ClosingPrice": "1845.00",
+                "changePrice": "-20.00",
+                "changePercent": "-1.07"
+            },
+            {
+                "Code": "0050",
+                "Name": "元大台灣50",
+                "ClosingPrice": "75.60",
+                "changePrice": "-0.35",
+                "changePercent": "-0.46"
+            },
+            {
+                "Code": "0056",
+                "Name": "元大高股息",
+                "ClosingPrice": "38.81",
+                "changePrice": "+0.31",
+                "changePercent": "+0.81"
+            },
+            {
+                "Code": "00646",
+                "Name": "元大 S&P 500",
+                "ClosingPrice": "67.25",
+                "changePrice": "+0.15",
+                "changePercent": "+0.22"
+            }
+        ]
+    }
+}

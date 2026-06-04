@@ -1,0 +1,14 @@
+[
+    {
+        "name": "NHK World",
+        "url": "https://news.web.nhk/n-data/conf/na/rss/cat6.xml"
+    },
+    {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    }
+]

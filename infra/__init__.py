@@ -1,0 +1,1 @@
+"""Infrastructure package for repo-level CDK entry points and stacks."""

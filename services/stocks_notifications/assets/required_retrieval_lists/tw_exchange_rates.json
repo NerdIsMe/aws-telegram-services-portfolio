@@ -1,0 +1,24 @@
+{
+    "exchangeRates": [
+        {
+            "name": "USD/NTD",
+            "ticker": "USDTWD=X"
+        },
+        {
+            "name": "USD/JPY",
+            "ticker": "USDJPY=X"
+        },
+        {
+            "name": "RMB/NTD",
+            "ticker": "CNYTWD=X"
+        },
+        {
+            "name": "EUR/NTD",
+            "ticker": "EURTWD=X"
+        },
+        {
+            "name": "JPY/NTD",
+            "ticker": "JPYTWD=X"
+        }
+    ]
+}

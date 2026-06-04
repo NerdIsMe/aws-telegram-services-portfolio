@@ -1,0 +1,8 @@
+{
+    "indexes": [
+        {
+            "name": "加權指數",
+            "ticker": "^TWII"
+        }
+    ]
+}

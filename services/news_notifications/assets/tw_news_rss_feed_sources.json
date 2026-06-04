@@ -1,0 +1,22 @@
+[
+    {
+        "name": "ETtoday News",
+        "url": "https://feeds.feedburner.com/ettoday/news"
+    },
+    {
+        "name": "CNA Politics",
+        "url": "https://feeds.feedburner.com/rsscna/politics"
+    },
+    {
+        "name": "Liberty Times Politics",
+        "url": "https://news.ltn.com.tw/rss/politics.xml"
+    },
+    {
+        "name": "CNA International",
+        "url": "https://feeds.feedburner.com/rsscna/intworld"
+    },
+    {
+        "name": "CNA Finance",
+        "url": "https://feeds.feedburner.com/rsscna/finance"
+    }
+]
